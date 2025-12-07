@@ -1,6 +1,6 @@
 
 <h1 align="center">Hi 👋, I'm Elif Hazımlı</h1>
-<h3 align="center">A industrial engineering student from Türkiye</h3>
+<h3 align="center">An industrial engineering student from Türkiye</h3>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
